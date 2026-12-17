@@ -1,8 +1,8 @@
 import os
 
-ENTRY = """1. Off the heat now, lid on, rest 10 minutes: steam loosens the top layer without stirring scorch upward.
-2. Spoon only the pale top rice into a clean bowl, stopping well above the dark crust; never scrape the bottom.
-3. Fluff once, cover 5 minutes with a damp towel and a bread slice on top to absorb the burnt smell.
+ENTRY = """1. Off heat now, lid on, rest 10 minutes: steam loosens the top layer without stirring scorch up.
+2. Spoon only pale top rice into a clean bowl, stopping above the dark crust; never scrape.
+3. Fluff once; cover 5 minutes with a damp towel and bread slice to absorb burnt smell.
 """
 
 
